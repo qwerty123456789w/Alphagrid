@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C9-ALPHA-GRID</title>
+    <style>
+        body { background: #050505; color: #0f0; font-family: 'Courier New', monospace; margin: 0; padding: 20px; text-align: center; }
+        h1 { color: #fff; text-shadow: 0 0 20px #0f0; letter-spacing: 5px; margin-bottom: 40px; border-bottom: 2px solid #333; display: inline-block; padding-bottom: 10px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; max-width: 1200px; margin: 0 auto; }
+        .card { background: rgba(0, 255, 0, 0.05); border: 1px solid #0f0; padding: 15px; border-radius: 4px; transition: 0.4s; font-weight: bold; font-size: 0.9em; position: relative; overflow: hidden; }
+        .card:hover { background: #0f0; color: #000; box-shadow: 0 0 25px #0f0; transform: scale(1.05); cursor: crosshair; }
+        /* Random Color Accents */
+        .c-blue { border-color: #00d4ff; color: #00d4ff; }
+        .c-red { border-color: #ff0055; color: #ff0055; }
+        .c-gold { border-color: #ffcc00; color: #ffcc00; }
+        .card::before { content: "ID: " attr(data-id); position: absolute; top: 2px; left: 5px; font-size: 8px; opacity: 0.5; }
+    </style>
+</head>
+<body>
+    <h1>C9-ALPHA-GRID // ACTIVE_USERS</h1>
+    <div class="grid">
+        <div class="card" data-id="001">JELORD</div><div class="card c-blue" data-id="002">RIKA</div>
+        <div class="card c-red" data-id="003">SILAS</div><div class="card c-gold" data-id="004">MR PRINCE</div>
+        <div class="card" data-id="005">I CEDI</div><div class="card c-blue" data-id="006">ABENDIN AUSTIN</div>
+        <div class="card c-red" data-id="007">AGYAMAN PRISCILLA</div><div class="card" data-id="008">ALVIN</div>
+        <div class="card c-gold" data-id="009">AMPOFO SAMUEL</div><div class="card" data-id="010">ANGELA</div>
+        <div class="card c-blue" data-id="011">ATHANANASIUS</div><div class="card c-red" data-id="012">KALIFA</div>
+        <div class="card" data-id="013">KESSE</div><div class="card c-gold" data-id="014">LAVELLED</div>
+        <div class="card c-blue" data-id="015">MICHELLE</div><div class="card" data-id="016">NANA KOFI</div>
+        <div class="card c-red" data-id="017">NTIAMOAH OBESE</div><div class="card c-gold" data-id="018">OBENG PHILIP</div>
+        <div class="card c-blue" data-id="019">OJAY</div><div class="card" data-id="020">RAPHAEL</div>
+        <div class="card c-red" data-id="021">RICHARD</div><div class="card c-gold" data-id="022">DANIEL G</div>
+        <div class="card" data-id="023">DANSO</div><div class="card c-blue" data-id="024">DENISE</div>
+        <div class="card c-red" data-id="025">ELIZABETH</div><div class="card c-gold" data-id="026">EVANGELINE</div>
+        <div class="card c-blue" data-id="027">FABIL</div><div class="card" data-id="028">GIFT</div>
+        <div class="card c-red" data-id="029">HARRIET</div><div class="card c-gold" data-id="030">HUDA</div>
+        <div class="card c-blue" data-id="031">SAMUEL</div><div class="card" data-id="032">SAPOLOMAN</div>
+        <div class="card c-red" data-id="033">SETH</div><div class="card c-gold" data-id="034">SUBMARINE</div>
+        <div class="card c-blue" data-id="035">RICK</div><div class="card" data-id="036">THOMAS</div>
+        <div class="card c-red" data-id="037">HUMBLE LION</div><div class="card c-gold" data-id="038">MR_CURTIS</div>
+        <div class="card c-blue" data-id="039">UM BLAISE</div>
+    </div>
+</body>
+</html>
+
